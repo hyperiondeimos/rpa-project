@@ -1,0 +1,128 @@
+2026-03-02T10:00:05Z :: level=ERROR :: user=pedro :: svc=payments :: endpoint=/pay :: status=500 :: latency_ms=2820 :: bytes=2100 :: amount=BRL 19.98 :: email=pedro@example.org :: phone=abc
+2026-03-02T10:00:30Z :: level=ERROR :: user=ana :: svc=catalog :: endpoint=/search :: status=503 :: latency_ms=1037 :: bytes=17917 :: order=AX1001 :: email=ana@mail.com :: phone=+55(11)97101-2596
+2026-03-02T10:00:00Z level=INFO user=ana missing separators
+2026-03-02T10:01:09Z :: level=INFO :: user=maria :: svc=shipping :: endpoint=/track :: status=204 :: latency_ms=149 :: bytes=10493 :: order=AX1002 :: phone=+55(11)93945-4999
+2026-03-02T10:01:39Z :: level=INFO :: user=vitor :: svc=orders :: endpoint=/cancel :: status=201 :: latency_ms=113 :: bytes=2598 :: order=AX1003 :: amount=BRL 25.50 :: phone=5592961406572
+2026-03-02T10:02:09Z :: level=INFO :: user=vitor :: svc=payments :: endpoint=/pay :: status=201 :: latency_ms=161 :: bytes=2329 :: order=AX1004 :: email=vitor@example.org :: phone=abc
+2026-03-02T10:02:35Z :: level=INFO :: user=lucas :: svc=shipping :: endpoint=/quote :: status=200 :: latency_ms=236 :: bytes=9618 :: order=AX1005 :: email=lucas@example.org :: phone=31 97580 5552
+2026-03-02T10:03:06Z :: level=ERROR :: user=bruno :: svc=shipping :: endpoint=/dispatch :: status=504 :: latency_ms=1017 :: bytes=2919 :: order=AX1006 :: email=bruno@example.org
+2026-03-02T10:01:00Z :: level=INFO :: user=ana :: svc=auth :: endpoint=/login :: status=200 :: latency_ms=xx :: bytes=100
+2026-03-02T10:03:32Z :: level=INFO :: user=ana :: svc=auth :: endpoint=/logout :: status=204 :: latency_ms=134 :: bytes=18757 :: order=AX1007 :: email=ana@empresa.com :: phone=abc
+2026-03-02T10:04:01Z :: level=INFO :: user=pedro :: svc=payments :: endpoint=/pay :: status=200 :: latency_ms=93 :: bytes=14638 :: order=AX1008 :: amount=BRL 9.99 :: email=pedro@empresa.com
+2026-03-02T10:04:39Z :: level=INFO :: user=maria :: svc=catalog :: endpoint=/item :: status=200 :: latency_ms=202 :: bytes=8465 :: email=maria@empresa.com
+2026-03-02T10:05:07Z :: level=INFO :: user=bruno :: svc=payments :: endpoint=/pay :: status=200 :: latency_ms=231 :: bytes=11427 :: amount=BRL 1234.56 :: email=bruno@site.co :: phone=+55(92)99652-5883
+2026-03-02T10:05:34Z :: level=INFO :: user=joao :: svc=orders :: endpoint=/create :: status=204 :: latency_ms=178 :: bytes=16672 :: order=AX1011 :: amount=BRL 10.00
+2026-03-02T10:06:03Z :: level=INFO :: user=vitor :: svc=orders :: endpoint=/cancel :: status=200 :: latency_ms=47 :: bytes=9355 :: order=AX1012 :: amount=BRL 99.90 :: email=vitor@site.co
+2026-03-02T10:06:35Z :: level=INFO :: user=lucas :: svc=auth :: endpoint=/logout :: status=200 :: latency_ms=126 :: bytes=6896 :: order=AX1013 :: phone=+55(92)98855-6636
+2026-03-02T10:07:10Z :: level=INFO :: user=pedro :: svc=auth :: endpoint=/logout :: status=200 :: latency_ms=151 :: bytes=11095 :: order=AX1014
+2026-03-02T10:07:37Z :: level=INFO :: user=lucas :: svc=auth :: endpoint=/login :: status=200 :: latency_ms=47 :: bytes=5152 :: email=lucas@example.org
+2026-03-02T10:08:05Z :: level=INFO :: user=nina :: svc=auth :: endpoint=/login :: status=200 :: latency_ms=244 :: bytes=3567 :: order=AX1016 :: phone=5511944571458
+2026-03-02T10:08:33Z :: level=INFO :: user=maria :: svc=catalog :: endpoint=/item :: status=201 :: latency_ms=179 :: bytes=13930 :: email=maria@example.org
+2026-03-02T10:09:08Z :: level=INFO :: user=nina :: svc=auth :: endpoint=/refresh :: status=200 :: latency_ms=174 :: bytes=16929 :: order=AX1018 :: email=nina@empresa.com
+2026-03-02T10:09:32Z :: level=INFO :: user=vitor :: svc=catalog :: endpoint=/recommend :: status=200 :: latency_ms=182 :: bytes=2223 :: order=AX1019 :: email=vitor@empresa.com
+2026-03-02T10:10:00Z :: level=INFO :: user=bruno :: svc=payments :: endpoint=/pay :: status=204 :: latency_ms=155 :: bytes=18606 :: order=AX1020 :: email=bruno@mail.com
+2026-03-02T10:10:37Z :: level=INFO :: user=vitor :: svc=catalog :: endpoint=/search :: status=204 :: latency_ms=173 :: bytes=8706 :: phone=+55(31)93246-7826
+2026-03-02T10:11:06Z :: level=INFO :: user=lucas :: svc=auth :: endpoint=/logout :: status=200 :: latency_ms=94 :: bytes=10121 :: phone=21 93342 5146
+2026-03-02T10:11:37Z :: level=INFO :: user=lucas :: svc=shipping :: endpoint=/dispatch :: status=200 :: latency_ms=210 :: bytes=7530 :: order=AX1023 :: email=lucas@site.co :: phone=5521962182510
+2026-03-02T10:12:00Z :: level=INFO :: user=vitor :: svc=shipping :: endpoint=/track :: status=200 :: latency_ms=138 :: bytes=11062 :: order=AX1024 :: email=vitor@empresa.com
+2026-03-02T10:01:00Z :: level=INFO :: user=ana :: svc=auth :: endpoint=/login :: status=200 :: latency_ms=xx :: bytes=100
+2026-03-02T10:12:33Z :: level=ERROR :: user=lucas :: svc=payments :: endpoint=/refund :: status=503 :: latency_ms=3540 :: bytes=6149 :: order=AX1025 :: amount=BRL 50.00 :: email=lucas@example.org
+2026-03-02T10:13:01Z :: level=INFO :: user=joao :: svc=shipping :: endpoint=/quote :: status=201 :: latency_ms=44 :: bytes=3102 :: email=joao@empresa.com :: phone=5592984341189
+2026-03-02T10:13:38Z :: level=INFO :: user=bruno :: svc=catalog :: endpoint=/search :: status=200 :: latency_ms=174 :: bytes=8013 :: phone=5511943056111
+2026-03-02T10:14:08Z :: level=WARN :: user=bruno :: svc=shipping :: endpoint=/track :: status=401 :: latency_ms=336 :: bytes=795 :: email=bruno@@site.org :: phone=11 99425 8778
+2026-03-02T10:14:37Z :: level=INFO :: user=pedro :: svc=shipping :: endpoint=/track :: status=201 :: latency_ms=169 :: bytes=10285 :: phone=+55(11)97630-6694
+2026-03-02T10:15:02Z :: level=INFO :: user=bruno :: svc=shipping :: endpoint=/quote :: status=200 :: latency_ms=61 :: bytes=12680 :: email=bruno@mail.com
+2026-03-02T10:15:30Z :: level=INFO :: user=joao :: svc=orders :: endpoint=/status :: status=200 :: latency_ms=107 :: bytes=12132 :: email=joao@site.co :: phone=abc
+2026-03-02T10:16:01Z :: level=INFO :: user=nina :: svc=auth :: endpoint=/login :: status=204 :: latency_ms=238 :: bytes=362 :: order=AX1032 :: phone=5592974541368
+2026-03-02T10:16:34Z :: level=WARN :: user=lucas :: svc=catalog :: endpoint=/recommend :: status=401 :: latency_ms=563 :: bytes=12963 :: phone=abc
+2026-03-02T10:17:08Z :: level=INFO :: user=nina :: svc=catalog :: endpoint=/recommend :: status=200 :: latency_ms=215 :: bytes=19338
+2026-03-02T10:17:40Z :: level=INFO :: user=ana :: svc=payments :: endpoint=/pay :: status=204 :: latency_ms=132 :: bytes=3637 :: order=AX1035 :: amount=BRL 9.99 :: email=ana@example.org :: phone=+55(31)92148-9240
+2026-03-02T10:18:10Z :: level=INFO :: user=vitor :: svc=orders :: endpoint=/create :: status=201 :: latency_ms=100 :: bytes=6924 :: order=AX1036 :: email=vitor@empresa.com :: phone=+55(21)91765-4248
+2026-03-02T10:18:39Z :: level=INFO :: user=bruno :: svc=orders :: endpoint=/cancel :: status=204 :: latency_ms=74 :: bytes=608 :: order=AX1037 :: amount=BRL 1234.56 :: email=bruno@site.co
+2026-03-02T10:01:00Z :: level=INFO :: user=ana :: svc=auth :: endpoint=/login :: status=200 :: latency_ms=xx :: bytes=100
+2026-03-02T10:19:04Z :: level=INFO :: user=vitor :: svc=payments :: endpoint=/invoice :: status=200 :: latency_ms=119 :: bytes=3013 :: amount=BRL 50.00
+2026-03-02T10:19:37Z :: level=ERROR :: user=pedro :: svc=auth :: endpoint=/login :: status=500 :: latency_ms=857 :: bytes=4844 :: email=pedro@site.co
+2026-03-02T10:20:05Z :: level=INFO :: user=vitor :: svc=shipping :: endpoint=/quote :: status=200 :: latency_ms=40 :: bytes=16311 :: email=vitor@example.org :: phone=+55(21)92980-6428
+2026-03-02T10:20:35Z :: level=WARN :: user=pedro :: svc=payments :: endpoint=/pay :: status=400 :: latency_ms=427 :: bytes=8497 :: order=AX1041 :: amount=BRL 99.90 :: email=pedro@site.co
+2026-03-02T10:21:04Z :: level=INFO :: user=bruno :: svc=auth :: endpoint=/login :: status=201 :: latency_ms=151 :: bytes=16943 :: order=AX1042
+2026-03-02T10:21:36Z :: level=ERROR :: user=pedro :: svc=catalog :: endpoint=/recommend :: status=502 :: latency_ms=854 :: bytes=1821 :: email=pedro@mail.com :: phone=21 98955 1802
+2026-03-02T10:22:02Z :: level=INFO :: user=carla :: svc=orders :: endpoint=/status :: status=201 :: latency_ms=229 :: bytes=8725 :: order=AX1044 :: amount=BRL 100.00 :: email=carla@empresa.com :: phone=5531946048421
+2026-03-02T10:22:37Z :: level=INFO :: user=nina :: svc=auth :: endpoint=/login :: status=200 :: latency_ms=84 :: bytes=11405 :: email=nina@mail.com
+2026-03-02T10:23:06Z :: level=INFO :: user=nina :: svc=auth :: endpoint=/logout :: status=201 :: latency_ms=126 :: bytes=2233 :: order=AX1046 :: email=nina@mail.com :: phone=abc
+2026-03-02T10:00:00Z level=INFO user=ana missing separators
+2026-03-02T10:23:36Z :: level=ERROR :: user=ana :: svc=auth :: endpoint=/login :: status=504 :: latency_ms=3649 :: bytes=15708 :: email=ana@@site.org
+2026-03-02T10:24:08Z :: level=ERROR :: user=vitor :: svc=auth :: endpoint=/login :: status=502 :: latency_ms=1001 :: bytes=17316 :: email=vitor@example.org :: phone=92 91022 3058
+2026-03-02T10:24:39Z :: level=ERROR :: user=bruno :: svc=auth :: endpoint=/refresh :: status=503 :: latency_ms=3081 :: bytes=14533 :: email=bruno@@site.org :: phone=11 97358 5274
+2026-03-02T10:25:09Z :: level=INFO :: user=nina :: svc=orders :: endpoint=/status :: status=201 :: latency_ms=120 :: bytes=8141 :: order=AX1050 :: amount=BRL 10.00
+2026-03-02T10:25:34Z :: level=INFO :: user=maria :: svc=shipping :: endpoint=/track :: status=204 :: latency_ms=147 :: bytes=2857 :: order=AX1051 :: email=maria@mail.com :: phone=abc
+2026-03-02T10:26:03Z :: level=INFO :: user=bruno :: svc=catalog :: endpoint=/search :: status=200 :: latency_ms=166 :: bytes=6767 :: order=AX1052 :: phone=+55(11)95342-5832
+2026-03-02T10:26:39Z :: level=INFO :: user=joao :: svc=auth :: endpoint=/logout :: status=201 :: latency_ms=210 :: bytes=2048 :: email=joao@mail.com :: phone=+55(11)97805-1849
+2026-03-02T10:27:02Z :: level=INFO :: user=carla :: svc=payments :: endpoint=/pay :: status=200 :: latency_ms=124 :: bytes=6448 :: order=AX1054 :: phone=abc
+2026-03-02T10:27:32Z :: level=INFO :: user=lucas :: svc=orders :: endpoint=/create :: status=201 :: latency_ms=147 :: bytes=4253 :: email=lucas@site.co
+2026-03-02T10:28:06Z :: level=INFO :: user=vitor :: svc=auth :: endpoint=/logout :: status=204 :: latency_ms=154 :: bytes=6525 :: order=AX1056 :: phone=+55(31)95063-7631
+2026-03-02T10:28:36Z :: level=INFO :: user=lucas :: svc=payments :: endpoint=/refund :: status=200 :: latency_ms=231 :: bytes=2259 :: amount=BRL 25.50 :: phone=5521961855515
+2026-03-02T10:29:00Z :: level=WARN :: user=rafa :: svc=payments :: endpoint=/pay :: status=401 :: latency_ms=360 :: bytes=15461 :: amount=BRL 51.00 :: phone=5531939971142
+2026-03-02T10:29:32Z :: level=WARN :: user=carla :: svc=orders :: endpoint=/status :: status=404 :: latency_ms=595 :: bytes=2789 :: order=AX1059 :: amount=BRL 10.00 :: email=carla@example.org :: phone=+55(21)93632-7988
+2026-03-02T10:30:01Z :: level=INFO :: user=lucas :: svc=auth :: endpoint=/login :: status=201 :: latency_ms=167 :: bytes=14846 :: order=AX1060 :: email=lucas@mail.com
+2026-03-02T10:30:40Z :: level=WARN :: user=bruno :: svc=orders :: endpoint=/status :: status=404 :: latency_ms=315 :: bytes=8730 :: order=AX1061 :: amount=BRL 10.00 :: email=bruno@mail.com :: phone=31 95123 5029
+2026-03-02T10:31:10Z :: level=WARN :: user=vitor :: svc=payments :: endpoint=/pay :: status=400 :: latency_ms=329 :: bytes=14889 :: amount=BRL 25.50 :: email=vitor@mail.com
+2026-03-02T10:31:35Z :: level=INFO :: user=joao :: svc=shipping :: endpoint=/track :: status=201 :: latency_ms=238 :: bytes=407 :: order=AX1063 :: email=joao@mail.com :: phone=21 93316 1723
+2026-03-02T10:32:04Z :: level=INFO :: user=maria :: svc=payments :: endpoint=/refund :: status=201 :: latency_ms=213 :: bytes=12383 :: order=AX1064 :: amount=BRL 10.00 :: phone=abc
+2026-03-02T10:32:40Z :: level=INFO :: user=nina :: svc=payments :: endpoint=/invoice :: status=200 :: latency_ms=141 :: bytes=9085 :: order=AX1065 :: amount=BRL 51.00 :: phone=+55(21)97784-7823
+2026-03-02T10:33:05Z :: level=WARN :: user=pedro :: svc=shipping :: endpoint=/quote :: status=400 :: latency_ms=281 :: bytes=14085 :: order=AX1066 :: email=pedro@site.co :: phone=+55(11)93129-1243
+2026-03-02T10:33:38Z :: level=INFO :: user=pedro :: svc=payments :: endpoint=/invoice :: status=204 :: latency_ms=134 :: bytes=16730 :: order=AX1067 :: amount=BRL 10.00 :: phone=31 94233 5941
+2026-03-02T10:34:00Z :: level=ERROR :: user=vitor :: svc=orders :: endpoint=/create :: status=504 :: latency_ms=3279 :: bytes=5451 :: email=vitor@mail.com
+2026-03-02T10:34:32Z :: level=INFO :: user=ana :: svc=shipping :: endpoint=/track :: status=200 :: latency_ms=138 :: bytes=11970 :: order=AX1069 :: email=ana@mail.com :: phone=abc
+2026-03-02T10:35:09Z :: level=INFO :: user=bruno :: svc=shipping :: endpoint=/dispatch :: status=204 :: latency_ms=103 :: bytes=14150 :: order=AX1070 :: email=bruno@mail.com :: phone=abc
+2026-03-02T10:35:39Z :: level=WARN :: user=vitor :: svc=auth :: endpoint=/logout :: status=429 :: latency_ms=151 :: bytes=4409 :: order=AX1071 :: email=vitor@empresa.com :: phone=+55(11)92347-6140
+2026-03-02T10:36:00Z :: level=WARN :: user=pedro :: svc=auth :: endpoint=/login :: status=400 :: latency_ms=303 :: bytes=6547 :: order=AX1072 :: phone=5511946222073
+2026-03-02T10:36:39Z :: level=WARN :: user=joao :: svc=orders :: endpoint=/cancel :: status=404 :: latency_ms=531 :: bytes=4904 :: order=AX1073 :: email=joao@mail.com :: phone=abc
+2026-03-02T10:37:02Z :: level=WARN :: user=bruno :: svc=orders :: endpoint=/status :: status=401 :: latency_ms=427 :: bytes=3970 :: amount=BRL 51.00 :: email=bruno@empresa.com :: phone=abc
+2026-03-02T10:37:35Z :: level=INFO :: user=carla :: svc=orders :: endpoint=/create :: status=201 :: latency_ms=98 :: bytes=5991 :: email=carla@site.co :: phone=21 91029 1553
+2026-03-02T10:38:02Z :: level=INFO :: user=pedro :: svc=shipping :: endpoint=/track :: status=201 :: latency_ms=52 :: bytes=4526 :: order=AX1076 :: email=pedro@@site.org :: phone=5521959762742
+2026-03-02T10:38:38Z :: level=INFO :: user=rafa :: svc=orders :: endpoint=/cancel :: status=200 :: latency_ms=92 :: bytes=12200 :: amount=BRL 10.00 :: phone=+55(11)98386-2569
+2026-03-02T10:39:10Z :: level=INFO :: user=bruno :: svc=shipping :: endpoint=/dispatch :: status=200 :: latency_ms=54 :: bytes=18626 :: email=bruno@example.org :: phone=+55(92)91720-2008
+2026-03-02T10:39:36Z :: level=INFO :: user=joao :: svc=payments :: endpoint=/pay :: status=200 :: latency_ms=196 :: bytes=18252 :: amount=BRL 50.00 :: email=joao@example.org
+2026-03-02T10:40:02Z :: level=INFO :: user=lucas :: svc=orders :: endpoint=/cancel :: status=200 :: latency_ms=225 :: bytes=15860 :: amount=BRL 100.00 :: email=lucas@mail.com :: phone=+55(92)95283-4805
+2026-03-02T10:40:31Z :: level=INFO :: user=bruno :: svc=payments :: endpoint=/refund :: status=204 :: latency_ms=181 :: bytes=14488 :: phone=+55(11)92399-9313
+2026-03-02T10:41:02Z :: level=INFO :: user=maria :: svc=auth :: endpoint=/login :: status=204 :: latency_ms=123 :: bytes=6489 :: email=maria@example.org :: phone=92 91434 8163
+2026-03-02T10:41:39Z :: level=ERROR :: user=maria :: svc=shipping :: endpoint=/track :: status=500 :: latency_ms=1186 :: bytes=4938 :: order=AX1083 :: email=maria@mail.com :: phone=+55(11)91470-1505
+2026-03-02T10:42:02Z :: level=WARN :: user=ana :: svc=payments :: endpoint=/invoice :: status=400 :: latency_ms=408 :: bytes=12108 :: order=AX1084 :: email=ana@example.org :: phone=+55(11)94328-2834
+2026-03-02T10:42:30Z :: level=ERROR :: user=lucas :: svc=orders :: endpoint=/status :: status=500 :: latency_ms=773 :: bytes=6917 :: order=AX1085 :: amount=BRL 25.50 :: email=lucas@empresa.com
+INVALID LINE WITHOUT PATTERN
+2026-03-02T10:43:05Z :: level=ERROR :: user=rafa :: svc=catalog :: endpoint=/item :: status=503 :: latency_ms=3552 :: bytes=1215 :: email=rafa@empresa.com :: phone=+55(92)99812-4548
+2026-03-02T10:43:39Z :: level=WARN :: user=joao :: svc=shipping :: endpoint=/quote :: status=401 :: latency_ms=190 :: bytes=342 :: order=AX1087 :: email=joao@mail.com
+2026-03-02T10:44:09Z :: level=INFO :: user=nina :: svc=orders :: endpoint=/cancel :: status=200 :: latency_ms=112 :: bytes=7235 :: amount=BRL 10.00
+2026-03-02T10:44:37Z :: level=WARN :: user=nina :: svc=payments :: endpoint=/invoice :: status=404 :: latency_ms=229 :: bytes=13348 :: phone=5592970944377
+2026-03-02T10:45:04Z :: level=INFO :: user=nina :: svc=catalog :: endpoint=/search :: status=201 :: latency_ms=201 :: bytes=7853 :: email=nina@empresa.com :: phone=abc
+2026-03-02T10:45:40Z :: level=INFO :: user=carla :: svc=auth :: endpoint=/logout :: status=201 :: latency_ms=216 :: bytes=8628 :: email=carla@mail.com :: phone=21 95939 3532
+2026-03-02T10:46:03Z :: level=WARN :: user=rafa :: svc=catalog :: endpoint=/item :: status=401 :: latency_ms=317 :: bytes=6402 :: order=AX1092
+2026-03-02T10:46:32Z :: level=ERROR :: user=lucas :: svc=auth :: endpoint=/logout :: status=502 :: latency_ms=3632 :: bytes=10099 :: email=lucas@empresa.com :: phone=+55(31)98600-1555
+2026-03-02T10:47:06Z :: level=ERROR :: user=pedro :: svc=auth :: endpoint=/refresh :: status=503 :: latency_ms=548 :: bytes=4846 :: order=AX1094 :: phone=11 98045 7900
+2026-03-02T10:47:40Z :: level=WARN :: user=rafa :: svc=auth :: endpoint=/refresh :: status=401 :: latency_ms=317 :: bytes=15073 :: order=AX1095 :: email=rafa@example.org :: phone=abc
+2026-03-02T10:48:07Z :: level=INFO :: user=rafa :: svc=shipping :: endpoint=/track :: status=204 :: latency_ms=209 :: bytes=6198 :: email=rafa@@site.org
+2026-03-02T10:48:31Z :: level=INFO :: user=nina :: svc=auth :: endpoint=/login :: status=204 :: latency_ms=240 :: bytes=6747 :: order=AX1097 :: email=nina@mail.com
+2026-03-02T10:49:08Z :: level=INFO :: user=carla :: svc=catalog :: endpoint=/item :: status=201 :: latency_ms=229 :: bytes=15172 :: order=AX1098 :: email=carla@empresa.com
+2026-03-02T10:49:39Z :: level=INFO :: user=ana :: svc=orders :: endpoint=/status :: status=201 :: latency_ms=142 :: bytes=2215 :: order=AX1099 :: amount=BRL 50.00 :: email=ana@site.co
+2026-03-02T10:50:08Z :: level=ERROR :: user=pedro :: svc=shipping :: endpoint=/quote :: status=502 :: latency_ms=3553 :: bytes=2457 :: email=pedro@mail.com
+2026-03-02T10:50:32Z :: level=INFO :: user=pedro :: svc=shipping :: endpoint=/dispatch :: status=204 :: latency_ms=206 :: bytes=4301 :: email=pedro@mail.com :: phone=31 95154 7981
+2026-03-02T10:51:07Z :: level=INFO :: user=bruno :: svc=orders :: endpoint=/create :: status=204 :: latency_ms=117 :: bytes=10696 :: order=AX1102 :: amount=BRL 1234.56 :: email=bruno@site.co
+2026-03-02T10:51:30Z :: level=INFO :: user=rafa :: svc=orders :: endpoint=/create :: status=204 :: latency_ms=128 :: bytes=19285 :: order=AX1103 :: amount=BRL 9.99 :: email=rafa@mail.com
+2026-03-02T10:52:02Z :: level=WARN :: user=carla :: svc=auth :: endpoint=/login :: status=429 :: latency_ms=565 :: bytes=5702 :: email=carla@empresa.com
+2026-03-02T10:52:38Z :: level=WARN :: user=bruno :: svc=auth :: endpoint=/logout :: status=401 :: latency_ms=265 :: bytes=14571 :: email=bruno@example.org :: phone=+55(11)98753-9078
+2026-03-02T10:53:07Z :: level=INFO :: user=joao :: svc=shipping :: endpoint=/quote :: status=201 :: latency_ms=82 :: bytes=17879 :: phone=5521986679152
+2026-03-02T10:53:37Z :: level=INFO :: user=pedro :: svc=payments :: endpoint=/pay :: status=204 :: latency_ms=132 :: bytes=1134 :: order=AX1107 :: amount=BRL 1234.56 :: phone=+55(31)98940-3367
+2026-03-02T10:54:03Z :: level=WARN :: user=joao :: svc=orders :: endpoint=/create :: status=404 :: latency_ms=419 :: bytes=17420 :: email=joao@site.co :: phone=abc
+2026-03-02T10:54:36Z :: level=INFO :: user=bruno :: svc=catalog :: endpoint=/item :: status=200 :: latency_ms=207 :: bytes=16328 :: email=bruno@site.co :: phone=abc
+2026-03-02T10:55:08Z :: level=INFO :: user=pedro :: svc=orders :: endpoint=/create :: status=200 :: latency_ms=51 :: bytes=6423 :: amount=BRL 1234.56
+2026-03-02T10:55:39Z :: level=INFO :: user=joao :: svc=catalog :: endpoint=/recommend :: status=200 :: latency_ms=94 :: bytes=1493 :: email=joao@empresa.com
+2026-03-02T10:56:00Z :: level=INFO :: user=lucas :: svc=payments :: endpoint=/refund :: status=200 :: latency_ms=241 :: bytes=10336 :: amount=BRL 25.50 :: email=lucas@example.org :: phone=+55(92)99155-9554
+2026-03-02T10:00:00Z level=INFO user=ana missing separators
+2026-03-02T10:56:31Z :: level=WARN :: user=pedro :: svc=catalog :: endpoint=/recommend :: status=429 :: latency_ms=238 :: bytes=663 :: email=pedro@mail.com :: phone=+55(31)99991-2671
+2026-03-02T10:57:10Z :: level=INFO :: user=joao :: svc=payments :: endpoint=/refund :: status=200 :: latency_ms=42 :: bytes=4186 :: email=joao@example.org :: phone=+55(11)98385-4070
+2026-03-02T10:57:35Z :: level=WARN :: user=joao :: svc=payments :: endpoint=/refund :: status=429 :: latency_ms=549 :: bytes=8524 :: amount=BRL 9.99 :: email=joao@empresa.com :: phone=+55(21)93719-8968
+2026-03-02T10:58:05Z :: level=INFO :: user=rafa :: svc=shipping :: endpoint=/dispatch :: status=204 :: latency_ms=82 :: bytes=4948 :: email=rafa@mail.com :: phone=abc
+2026-03-02T10:58:34Z :: level=WARN :: user=rafa :: svc=orders :: endpoint=/status :: status=404 :: latency_ms=423 :: bytes=19857 :: order=AX1117
+INVALID LINE WITHOUT PATTERN
+2026-03-02T10:59:09Z :: level=WARN :: user=rafa :: svc=shipping :: endpoint=/quote :: status=429 :: latency_ms=539 :: bytes=12527
+2026-03-02T10:59:34Z :: level=WARN :: user=carla :: svc=orders :: endpoint=/status :: status=429 :: latency_ms=430 :: bytes=1585 :: order=AX1119 :: amount=BRL 99.90 :: email=carla@example.org :: phone=abc
